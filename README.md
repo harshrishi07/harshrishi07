@@ -1,4 +1,6 @@
-&#x20;\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=28\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Hi+%F0%9F%91%8B%2C+I)'m+Harsh+Rishi;Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Exploring+the+World+of+AI" /> \</p>
+&#x20;\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=28\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Hi+%F0%9F%91%8B%2C+I)'m+Harsh+Rishi;Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Exploring+the+World+of+AI" />
+\</p>
 
 \<h2 align="center">Aspiring Data Scientist | Machine Learning Enthusiast\</h2>
 
@@ -33,17 +35,7 @@
 
 ### 🌐 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="YOUR_LINKEDIN_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:YOUR_EMAIL">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-3B82F6?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-3B82F6?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="YOUR_GITHUB_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-1D4ED8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-1D4ED8?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/harsh-rishi-283497152/)">     \<img src="[https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:harshrishi007@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-3B82F6?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-3B82F6?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[YOUR_GITHUB_URL](https://github.com/harshrishi07)">     \<img src="[https://img.shields.io/badge/GitHub-1D4ED8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-1D4ED8?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
 
 ---
 
