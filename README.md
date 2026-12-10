@@ -19,24 +19,40 @@
 
 ---
 
-### 🧠 Machine Learning & Data Science
+## 🧠 Machine Learning & Data Science
 
-\<p>   \<img src="[https://img.shields.io/badge/Python-2563EB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-2563EB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NumPy-3B82F6?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-3B82F6?style=for-the-badge\&logo=numpy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Seaborn-1D4ED8?style=for-the-badge&logoColor=white](https://img.shields.io/badge/Seaborn-1D4ED8?style=for-the-badge\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Matplotlib-2563EB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-2563EB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Scikit--Learn-3B82F6?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-3B82F6?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/ML_Algorithms-1D4ED8?style=for-the-badge&logoColor=white](https://img.shields.io/badge/ML_Algorithms-1D4ED8?style=for-the-badge\&logoColor=white)"/> \</p>
-
----
-
-### 🛠️ Tools & Technologies
-
-\<p>   \<img src="[https://img.shields.io/badge/Microsoft_Excel-2563EB?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft_Excel-2563EB?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SSMS_SQL-3B82F6?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SSMS_SQL-3B82F6?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Power_BI-1D4ED8?style=for-the-badge&logo=powerbi&logoColor=white](https://img.shields.io/badge/Power_BI-1D4ED8?style=for-the-badge\&logo=powerbi\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Python-2563EB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-2563EB?style=for-the-badge\&logo=python\&logoColor=white)"/> \</p>
-
----
-
-### 🌐 Connect With Me
-
-\<p align="center">   \<a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/harsh-rishi-283497152/)">     \<img src="[https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:harshrishi007@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-3B82F6?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-3B82F6?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[YOUR_GITHUB_URL](https://github.com/harshrishi07)">     \<img src="[https://img.shields.io/badge/GitHub-1D4ED8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-1D4ED8?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-2563EB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-3B82F6?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Seaborn-1D4ED8?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-2563EB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-3B82F6?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ML_Algorithms-1D4ED8?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; 💙 Learning | Building | Growing
-\</p>
+## 🛠️ Tools & Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_Excel-2563EB?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SSMS_SQL-3B82F6?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-1D4ED8?style=for-the-badge&logo=powerbi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-2563EB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/harsh-rishi-283497152/">
+    <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:harshrishi007@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-3B82F6?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/harshrishi07">
+    <img src="https://img.shields.io/badge/GitHub-1D4ED8?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
