@@ -5,7 +5,7 @@
 <h2 align="center">Aspiring Data Scientist | ML Enthusiast</h2>
 
 <p align="center">
-  Turning data into insights and exploring the power of Machine Learning. ✨
+✴︎ Turning data into insights and exploring the power of Machine Learning ✴︎
 </p>
 
 ---
